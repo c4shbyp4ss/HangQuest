@@ -88,13 +88,13 @@ gcc --version
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/hangquest.git
+git clone https://github.com/c4shbyp4ss/hangquest.git
 
 # Entre na pasta do projeto
 cd hangquest
 
 # Compile o projeto
-gcc -o hangquest main.c hangquest.c palavras.c ascii.c
+gcc -o hangquest main.c
 ```
 
 ---
@@ -124,7 +124,3 @@ Após iniciar o jogo:
 | GCC | Compilação |
 
 ---
-
-<p align="center">
-  Se este projeto te ajudou, deixa uma ⭐ no repositório!
-</p>
